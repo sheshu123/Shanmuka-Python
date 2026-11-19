@@ -51,6 +51,36 @@ for k,v in d.items():
     print(k,v)
 
 
+#Nested Dictionaries
+
+school={"ravi":{"maths":90,"cs":95},"sita":{"maths":80,"cs":99}}
+
+print(school["ravi"]["cs"])
+
+print(school["sita"]["cs"])
+
+school["ravi"]["maths"]=100
+
+print(school["ravi"])
+
+#Dictionary Comprehension
+
+l=[11,12]
+for x in l:
+    if x%2==0:
+        print("even",x)
+
+
+
+
+print([f"{x} even" for x in [11,12] if x%2==0])
+
+
+
+
+
+
+
 
 
 
