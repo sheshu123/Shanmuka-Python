@@ -73,7 +73,19 @@ for x in l:
 
 
 
-print([f"{x} even" for x in [11,12] if x%2==0])
+# print([f"{x} even" for x in [11,12] if x%2==0])
+
+
+count=10
+
+name="Ravi"
+
+print(globals()["count"])
+
+print("name" in globals())
+
+
+
 
 
 
